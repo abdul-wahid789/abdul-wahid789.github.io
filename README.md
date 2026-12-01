@@ -7,7 +7,7 @@
   <tr>
     <td width="55%" valign="top">
       <h3>🔭 Profile summary</h3>
-• 🌱 I'm currently learning <b>I am taking the AI-Driven Full Stack Web Engineering Bootcamp by Programming Hero. I am diving deep into React, Next.js, Node.js, MongoDB, TypeScript, and AI-assisted coding workflows.</b><br/>
+Currently expanding my hands-on experience across the modern JavaScript ecosystem—focusing on React, Next.js, TypeScript, Node.js, and MongoDB—while leveraging AI-assisted development workflows to streamline architecture, debugging, and delivery.</b><br/>
 • 📫 How to reach me <b>abdulwahid.contact@gmail.com</b><br/>
 • ⚡ Fun fact <b>I once built a deep convolutional neural network to classify leaf and fruit diseases specifically for eggplants!</b><br/>
 • 😄 Pronouns: <b>he</b>
